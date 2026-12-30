@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d4728fb] - 2026-12-30 11:34:18 IST
+
+- **Progression**: `e8cb2d1` --> `838989c` --> `d4728fb`
+- **Old Commit Hash**: `e8cb2d1` (changelog commit: `838989c`)
+- **New Commit Hash**: `d4728fb`
+- **Timestamp (IST)**: `2026-12-30 11:34:18 IST`
+- **Commit Message**: `feat: add app state providers and navigation shell`
+
+### Progression Summary
+Added SettingsProvider and ContentProvider using Provider for reactive app state.
+Wired MultiProvider bootstrap in main.dart and SafelyApp locale/theme configuration.
+Added MainShell with bottom navigation using IndexedStack to preserve tab state.
+
+### Keylogger Report
+Checked latest keylog 2026-12-29__21-27-52.log (VS Code and Settings session entries only).
+That session log does not contain the code edits in this commit, so no match is claimed.
+This entry documents the actual staged project changes committed and pushed.
+
+---
+
 ## [e8cb2d1] - 2026-12-30 11:34:14 IST
 
 - **Progression**: `4f0bc4d` --> `cb667e2` --> `e8cb2d1`
