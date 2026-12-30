@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [8bce8e6] - 2026-12-30 11:34:51 IST
+
+- **Progression**: `0722979` --> `ad534fc` --> `8bce8e6`
+- **Old Commit Hash**: `0722979` (changelog commit: `ad534fc`)
+- **New Commit Hash**: `8bce8e6`
+- **Timestamp (IST)**: `2026-12-30 11:34:51 IST`
+- **Commit Message**: `chore: finalize project metadata and ignore rules`
+
+### Progression Summary
+Added executable ignore rules to keep compiled binaries out of GitHub.
+Committed analyzer configuration, dependency lockfile, and Flutter metadata files.
+Added keylogger helper scripts and source without committing compiled .exe binaries or local.properties.
+
+### Keylogger Report
+Checked latest keylog 2026-12-29__21-27-52.log (VS Code and Settings session entries only).
+That session log does not contain the code edits in this commit, so no match is claimed.
+This entry documents the actual staged project changes committed and pushed.
+
+---
+
 ## [0722979] - 2026-12-30 11:34:46 IST
 
 - **Progression**: `f5ee8d3` --> `48a177d` --> `0722979`
