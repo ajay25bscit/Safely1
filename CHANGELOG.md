@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [98968ea] - 2026-12-30 11:34:37 IST
+
+- **Progression**: `da2525e` --> `48c49f0` --> `98968ea`
+- **Old Commit Hash**: `da2525e` (changelog commit: `48c49f0`)
+- **New Commit Hash**: `98968ea`
+- **Timestamp (IST)**: `2026-12-30 11:34:37 IST`
+- **Commit Message**: `feat: add profile, settings, and info screens`
+
+### Progression Summary
+Added Profile screen showing progress stats and persisted language and theme controls.
+Added notification preference and test notification controls in Profile.
+Added About, Privacy Policy, and Educational Disclaimer screens.
+
+### Keylogger Report
+Checked latest keylog 2026-12-29__21-27-52.log (VS Code and Settings session entries only).
+That session log does not contain the code edits in this commit, so no match is claimed.
+This entry documents the actual staged project changes committed and pushed.
+
+---
+
 ## [da2525e] - 2026-12-30 11:34:32 IST
 
 - **Progression**: `e9bd148` --> `8064f0b` --> `da2525e`
