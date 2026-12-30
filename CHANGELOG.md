@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [74f3b50] - 2026-12-30 11:34:23 IST
+
+- **Progression**: `d4728fb` --> `25d1166` --> `74f3b50`
+- **Old Commit Hash**: `d4728fb` (changelog commit: `25d1166`)
+- **New Commit Hash**: `74f3b50`
+- **Timestamp (IST)**: `2026-12-30 11:34:23 IST`
+- **Commit Message**: `feat: add onboarding, home, and learning screens`
+
+### Progression Summary
+Added animated splash screen and 3-page bilingual onboarding flow.
+Added Home dashboard with daily tip, category grid, emergency banner, and progress summary.
+Added Learn screen with category chips and filtered bilingual topic lists.
+
+### Keylogger Report
+Checked latest keylog 2026-12-29__21-27-52.log (VS Code and Settings session entries only).
+That session log does not contain the code edits in this commit, so no match is claimed.
+This entry documents the actual staged project changes committed and pushed.
+
+---
+
 ## [d4728fb] - 2026-12-30 11:34:18 IST
 
 - **Progression**: `e8cb2d1` --> `838989c` --> `d4728fb`
