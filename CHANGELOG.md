@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [52e727e] - 2026-12-30 11:33:59 IST
+
+- **Progression**: `6068be2` --> `e8660bc` --> `52e727e`
+- **Old Commit Hash**: `6068be2` (changelog commit: `e8660bc`)
+- **New Commit Hash**: `52e727e`
+- **Timestamp (IST)**: `2026-12-30 11:33:59 IST`
+- **Commit Message**: `feat: add core data models and SQLite database schema`
+
+### Progression Summary
+Added Dart models for categories, topics, quiz items, results, tips, progress, and helplines.
+Implemented AppDatabase with SQLite schema v2, indexes, foreign keys, and constraints.
+Added v1 to v2 migration logic and shared database table/name constants.
+
+### Keylogger Report
+Checked latest keylog 2026-12-29__21-27-52.log (VS Code and Settings session entries only).
+That session log does not contain the code edits in this commit, so no match is claimed.
+This entry documents the actual staged project changes committed and pushed.
+
+---
+
 ## [6068be2] - 2026-12-30 11:33:50 IST
 
 - **Progression**: `fdf6131` --> `a024d09` --> `6068be2`
