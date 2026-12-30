@@ -1,0 +1,77 @@
+import '../../models/safety_topic.dart';
+
+Map<String, Object?> buildTopicRow({
+  required int categoryId,
+  required String slug,
+  required String titleEn,
+  required String titleTa,
+  required String summaryEn,
+  required String summaryTa,
+  required List<String> rightsEn,
+  required List<String> rightsTa,
+  required String exampleEn,
+  required String exampleTa,
+  required List<String> actionsEn,
+  required List<String> actionsTa,
+  required List<String> precautionsEn,
+  required List<String> precautionsTa,
+  required List<OfficialReference> references,
+  required String keywordsEn,
+  required String keywordsTa,
+  bool featured = false,
+  String lastReviewed = '2026-12-01',
+}) {
+  final topic = SafetyTopic(
+    id: 0,
+    categoryId: categoryId,
+    slug: slug,
+    titleEn: titleEn,
+    titleTa: titleTa,
+    summaryEn: summaryEn,
+    summaryTa: summaryTa,
+    rightsEn: rightsEn,
+    rightsTa: rightsTa,
+    exampleEn: exampleEn,
+    exampleTa: exampleTa,
+    actionsEn: actionsEn,
+    actionsTa: actionsTa,
+    precautionsEn: precautionsEn,
+    precautionsTa: precautionsTa,
+    references: references,
+    keywordsEn: keywordsEn,
+    keywordsTa: keywordsTa,
+    featured: featured,
+    lastReviewed: lastReviewed,
+  );
+  return topic.toMap()..remove('id');
+}
+
+Map<String, Object?> buildQuestionRow({
+  required int categoryId,
+  required String slug,
+  required String questionEn,
+  required String questionTa,
+  required List<String> optionsEn,
+  required List<String> optionsTa,
+  required int correctIndex,
+  required String explanationEn,
+  required String explanationTa,
+}) {
+  return {
+    'category_id': categoryId,
+    'slug': slug,
+    'question_en': questionEn,
+    'question_ta': questionTa,
+    'opt1_en': optionsEn[0],
+    'opt2_en': optionsEn[1],
+    'opt3_en': optionsEn[2],
+    'opt4_en': optionsEn[3],
+    'opt1_ta': optionsTa[0],
+    'opt2_ta': optionsTa[1],
+    'opt3_ta': optionsTa[2],
+    'opt4_ta': optionsTa[3],
+    'correct_index': correctIndex,
+    'explanation_en': explanationEn,
+    'explanation_ta': explanationTa,
+  };
+}
