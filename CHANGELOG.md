@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [bfad01f] - 2026-12-30 11:34:04 IST
+
+- **Progression**: `52e727e` --> `18c5f7a` --> `bfad01f`
+- **Old Commit Hash**: `52e727e` (changelog commit: `18c5f7a`)
+- **New Commit Hash**: `bfad01f`
+- **Timestamp (IST)**: `2026-12-30 11:34:04 IST`
+- **Commit Message**: `feat: add seeded safety categories and bilingual topic content`
+
+### Progression Summary
+Added the 10 bilingual safety categories and official reference constants.
+Added 40 bilingual safety topics across all categories with rights, steps, and precautions.
+Added shared seed helpers to serialize topic rows consistently into SQLite.
+
+### Keylogger Report
+Checked latest keylog 2026-12-29__21-27-52.log (VS Code and Settings session entries only).
+That session log does not contain the code edits in this commit, so no match is claimed.
+This entry documents the actual staged project changes committed and pushed.
+
+---
+
 ## [52e727e] - 2026-12-30 11:33:59 IST
 
 - **Progression**: `6068be2` --> `e8660bc` --> `52e727e`
